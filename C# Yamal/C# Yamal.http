@@ -1,0 +1,6 @@
+@C__Yamal_HostAddress = http://localhost:5029
+
+GET {{C__Yamal_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
